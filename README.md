@@ -92,7 +92,7 @@ python3 scripts/generate_synthetic_fixture.py --output resultados/regenerated.wa
 
 ## Documentation, authorship and license
 
-The [technical manual](_book/Parole-Functional-Ecosystem.pdf), also available in its [Quarto source format](https://github.com/bHerreno/parole/blob/main/docs/concepto.qmd), includes the methodological clarification dated 2026-11-16, alongside the theoretical background.
+The [technical manual](_book/Parole--Functional-Ecosystem.pdf), also available in its [Quarto source format](https://github.com/bHerreno/parole/blob/main/docs/concepto.qmd), includes the methodological clarification dated 2026-11-16, alongside the theoretical background.
 
 PAROLE was originally developed by Daedalus Lab as part of MULTIFLOW, funded by the Ministry of Science, Innovation, and Universities of Spain. This repository is **Brian Herreño Jiménez**'s independently maintained and developed research fork ([contact](mailto:brian.herreno@gmail.com)). Under the agreement between the parties, Brian Herreño Jiménez retains the right to independently use, modify, develop, distribute, and commercially exploit the software without requiring institutional approval. Likewise, the original research team retains its independence to develop and maintain its own version of the project. Both parties operate independently, with the GPL-3 license as the common licensing framework. The shared project is maintained at [daedalusLAB/parole](https://github.com/daedalusLAB/parole).
 
